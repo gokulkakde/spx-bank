@@ -330,7 +330,7 @@ def send_real_email(to_email, subject, html_body, plain_text):
 
         if not smtp_user or not smtp_pass:
             print("WARNING: SMTP credentials not set. Simulated email:")
-            print(f"To: {to_email}\nSubject: {subject}\nBody: HTML Content rendered")
+            print(f"To: {to_email}\nSubject: {subject}\n{plain_text}\n")
             return True
 
         msg = EmailMessage()
